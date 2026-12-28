@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: agent
+      POSTGRES_PASSWORD: local-demo-only
+      POSTGRES_DB: agent
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agent"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  agent:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      AGENT_PROVIDER: demo
+      DATABASE_URL: postgresql://agent:local-demo-only@db:5432/agent
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  pgdata:

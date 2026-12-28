@@ -1,0 +1,17 @@
+{
+  "vacancy": {
+    "title": "AI Engineer — демонстрационная вакансия",
+    "url": "https://example.invalid/vacancy/demo-ai-engineer",
+    "description": "Синтетическое объявление, не реальная вакансия.\nТребования:\nPython: от 3 лет коммерческой разработки.\nFastAPI и REST API.\nОпыт проектирования AI-агентов и tool calling.\nRAG.\nPostgreSQL.\nKubernetes.\nБудет плюсом:\nMCP и evals."
+  },
+  "candidate": {
+    "name": "Алекс Примеров (демо)",
+    "evidence": [
+      {"id":"E01","title":"Сервис статусов","text":"Разработал REST API на FastAPI для локального сервиса статусов; написал тесты.","skills":["Python","FastAPI","REST API","tests"],"context":"personal","years":0.5},
+      {"id":"E02","title":"Агент заявок","text":"Спроектировал учебный AI-агент с tool calling и контролем действий.","skills":["agents","tool calling"],"context":"education"},
+      {"id":"E03","title":"Поиск по документам","text":"Реализовал RAG-поиск по локальному набору документов со ссылками на источники.","skills":["RAG"],"context":"personal"},
+      {"id":"E04","title":"Пробелы","text":"Kubernetes пока не изучал.","skills":["Kubernetes"],"context":"gap"},
+      {"id":"E05","title":"Проверки агента","text":"Создал evals для синтетического набора запросов и проверил ссылки на доказательства.","skills":["evals"],"context":"education"}
+    ]
+  }
+}
